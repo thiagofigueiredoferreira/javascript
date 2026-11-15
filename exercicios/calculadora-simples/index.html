@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora Simples</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="calculadora">
+    <!-- Visor da calculadora -->
+
+      <!--  readonly: Trava o campo para digitação direta pelo teclado (evitando que alguém digite letras por engano)
+        --  placeholder="0": Mostra um 0 cinza de fundo enquanto o visor está vazio.
+        -->
+    <input type="text" id="visor" readonly placeholder="0">
+
+    <!-- Teclado de botões -->
+    <div class="botoes">
+
+      <!--
+       Atributo onclick="...": É a ponte direta com o JavaScript. Quando o usuário clica no botão, o navegador dispara a função escrita ali dentro:
+      -->
+      <button onclick="limparVisor()" class="btn-clear">C</button>
+      <button onclick="adicionarCaractere('/')">/</button>
+      <button onclick="adicionarCaractere('*')">*</button>
+      <button onclick="adicionarCaractere('-')">-</button>
+
+      <button onclick="adicionarCaractere('7')">7</button>
+      <button onclick="adicionarCaractere('8')">8</button>
+      <button onclick="adicionarCaractere('9')">9</button>
+      <button onclick="adicionarCaractere('+')">+</button>
+
+      <button onclick="adicionarCaractere('4')">4</button>
+      <button onclick="adicionarCaractere('5')">5</button>
+      <button onclick="adicionarCaractere('6')">6</button>
+      <button onclick="calcularResultado()" class="btn-igual">=</button>
+
+      <button onclick="adicionarCaractere('1')">1</button>
+      <button onclick="adicionarCaractere('2')">2</button>
+      <button onclick="adicionarCaractere('3')">3</button>
+      <button onclick="adicionarCaractere('0')">0</button>
+      <button onclick="adicionarCaractere('.')">.</button>
+    </div>
+  </div>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <p>Feito por <strong>Thiago Figueiredo Ferreira</strong></p>
+    <div class="links-rodape">
+      <a href="https://github.com/thiagofigueiredoferreira" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <span class="divisor">•</span>
+      <a href="https://linkedin.com/in/thiiagodev" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
