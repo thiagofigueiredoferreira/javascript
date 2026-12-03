@@ -1,5 +1,5 @@
 const product = {
-    name: Mouse,
+    name: "Mouse",
     quantity: 100,
 
 }
