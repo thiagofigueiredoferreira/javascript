@@ -9,4 +9,23 @@
   determinadas propriedades obrigatórias.
   */
 
-  
+  const user = {
+    // id: 1,
+    // name: "Thiago",
+    // address:{
+    //   street: "Avenida",
+    //   city: "São Paulo",
+    //   geo: {
+    //     latitude: 47.8080,
+    //     longitude: 54.0098,
+    //   },
+    // },
+    message: function (){
+      console.log(`$Olá, ${this.name}!`)
+    },
+  }
+
+  console.log(user?.address)
+  console.log(user?.address?.street)
+
+  user.message?.()
